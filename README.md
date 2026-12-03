@@ -1,4 +1,4 @@
-# lit_gadgtron : Multi-Project Gadgetron repository
+# lit_gadgetron : Multi-Project Gadgetron repository
 
 This repository hosts public facing code for gadgetron from the laboratory of imaging technology, NHLBI, NIH.
 It contains multiple research projects. **Each branch corresponds to a distinct project and its associated journal article (publication).**  
@@ -16,9 +16,9 @@ Browse branches to access the code, data, and manuscript for each publication.
 | Branch Name | Publication Title | Brief description| Article Link |
 | :---: | :---: | :---: | :---: |
 | [`cardiac_4D_imoco`](https://github.com/NHLBI/lit_gadgetron/tree/cardiac_4D_imoco)         | Isotropic 3D cardiac cine imaging at 0.55 T using stack-of-spiral sampling and four-dimensional iterative motion compensation (4D iMoCo) | 4D iterative motion compensated image reconstruction for cardiac resolved imaging using stack of spirals| [10.1016/j.jocmr.2026.102698](https://doi.org/10.1016/j.jocmr.2026.102698) |
-| [`auto_venc_calibration`](https://github.com/NHLBI/lit_gadgetron/tree/auto_venc_calibration)    | Automatic velocity encoding (VENC) calibration for quantitative flow measurement to improve precision | Cartesian phase contrast image reconstruction with feedback messaging to automatically estimate  velocity encoding limit (VENC). | In preparation |
-| [`cardiopulmonary_bstar`](https://github.com/NHLBI/lit_gadgetron/tree/cardiopulmonary_bstar)  | “Two-for-one”: 3D cardiac and pulmonary MR imaging from a single acquisition using bSTAR | Dual image reconstruction pipeline (cardiac-resolved whole heart and respiratory resolved lung) for bSTAR acquisition (3D radial sampling, Pulseq) | In preparation |
-
+| [`auto_venc_calibration`](https://github.com/NHLBI/lit_gadgetron/tree/auto_venc_calibration)    | Autonomous Velocity Encoding (VENC) Selection Improves Precision of Quantitative Flow Measurement | Cartesian phase contrast image reconstruction with feedback messaging to automatically estimate  velocity encoding limit (VENC). | [10.1002/jmri.70443](https://doi.org/10.1002/jmri.70443) |
+| [`cardiopulmonary_bstar`](https://github.com/NHLBI/lit_gadgetron/tree/cardiopulmonary_bstar)  | “Two-for-one”: 4D Cardiac and Pulmonary MR Imaging From a Single Acquisition Using bSTAR | Dual image reconstruction pipeline (cardiac-resolved whole heart and respiratory resolved lung) for bSTAR acquisition (3D radial sampling, Pulseq) | [10.1002/mrm.70504](https://doi.org/10.1002/mrm.70504) |
+| [`volumetric_rt_mri`](https://github.com/NHLBI/lit_gadgetron/tree/volumetric_rt_mri)  | Volumetric real-time magnetic resonance imaging for the guidance of cardiac catheterization at 0.55T | Inline image reconstruction pipeline for volumetric, stack-of-spirals real-time acquisitions to guide invasive procedures such as right-heart catheterization | [10.1016/j.jocmr.2026.102792](https://doi.org/10.1016/j.jocmr.2026.102792) |
 ## How to access a project
 
 1. Clone the repository:
